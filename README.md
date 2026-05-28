@@ -1,4 +1,5 @@
 # League Combat Lab
+<img width="1905" height="917" alt="image" src="https://github.com/user-attachments/assets/780f3ba6-eebb-436a-a1bf-bf3fda0e7061" />
 
 A Vite React combat simulation lab with:
 
